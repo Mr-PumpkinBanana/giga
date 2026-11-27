@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    body{
+        justify-content: center;
+        background-image: url(images/reshetka-metallicheskaya-stacionarnaya.jpeg);
+        background-color: rgba(0, 0, 0, 0.5);
+        background-blend-mode: darken;
+        background-size: cover;
+        background-position: center;
+         background-repeat: no-repeat;
+    }
+    h1{
+        justify-content: center;
+        background-color: rgb(0, 0, 0);
+        color: white;
+        height: 50px;
+        text-align: center;
+    }
+    .kryg{
+       justify-content: center;
+       display: grid;
+       grid-template-columns: 400px 400px;
+       gap: 1400px
+    }
+    .shar{
+        width: 400px;
+        height: 400px;
+
+        animation: spin 9s linear infinite;
+    }
+
+    .mainc{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    h2{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        background-color: black;
+        color: white;
+    }
+
+    aside{
+        display: flex;
+        justify-content: center;
+        gap:20px;
+    }
+
+ .add{
+    width: 300px;
+    height: 150px;
+ }
+
+    @keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style>
+<body>
+    <audio id ="bg-music" src="music/Михаил Круг - Исповедь.mp3" loop></audio>
+
+    <h1>АРЕСТАНТ №993</h1>
+
+    <div class = "kryg">
+        <img class = "shar" src="images/kryg.png" alt="">
+        <img class = "shar" src="images/kryg.png" alt="">
+    </div>
+
+    <div class = "mainc"><img src="images/zak.jpg" alt=""></div>
+
+    <h2><p>Вечер в хату, пацаны. Слышали, что у нас пополнение? Знакомьтесь, это я — Саня. Голова варит так, что любой местный авторитет позавидует. Заехал я сюда, конечно, по ошибке, чистая шутка судьбы, но раз уж оказался на районе, давайте знакомиться по понятиям. У вас тут, смотрю, свои законы, а у меня — свои скиллы, которые на воле на вес золота ценятся. Я в авторитете у С++: если надо разрулить тяжелые вопросы с памятью или написать серьезный движок, я тут как тут, с этим языком я на ты, в обиду себя не дам и любой баг на место поставлю. Также я смотрящий за фронтендом: HTML, CSS и JS — это моя территория, могу такую маляву в браузере сверстать и оживить, что даже самый суровый вертухай засмотрится, все ровно, по сетке, без косяков. А еще я прошел школу жизни на Скрэтче — да, не смейтесь, с этого все начинали, это как малолетка, там я постигал азы, двигал кота и учился логике, прежде чем заехать в серьезный мир большого кода. Сразу хочу предупредить по-братски, пока не начались качели: в долг здесь лучше вообще не брать, а если уж перехватил чифира, сигарет или пару строк кода до получки — возвращай строго вовремя, слово держи. Иначе на счетчик поставят так, что мало не покажется, и придет за тобой местный Геншин, а с ним шутки плохи: выбьет из тебя всю дурь, как легу из баннера, и заставит до конца срока дейлики в камере закрывать без права на амнистию. Короче, мужики, мозгов у меня — палата, я вообще парень очень умный, любую задачу раскидаю по фактам за пять минут. Так что если кому-то надо сайт поднять, алгоритм оптимизировать или просто за жизнь перетереть — подходите, порешаем, а обижать меня не советую, а то так зашифрую ваши данные, что до конца срока не расшифруете.</p>
+</h2>
+
+<aside>    <img class ="add" src="images/avia.jpg" alt="">
+    <img class ="add" src="images/logo_betera.svg" alt="">
+    <img class ="add" src="images/Winline.png" alt=""></aside>
+
+
+</body>
+
+<script>
+  document.addEventListener('click', function() {
+    document.getElementById('bg-music').play();
+  }, { once: true });
+</script>
+
+</html>
